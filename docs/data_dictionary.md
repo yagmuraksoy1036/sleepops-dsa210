@@ -28,3 +28,27 @@ In going over my sleep records I saw that I had multiple entries for a date.Rath
 There are also some days where I forgot to record my sleep. I don't want to make up any values for those days,so I'll just leave them as missing in my dataset.
 
 The Screen Time data is a little different. Right now, most of what I have is weekly summaries, while my sleep records are daily. I'm not sure yet how much of it I'll be able to use,so I'll look that once I start working with everything in Python.
+
+
+## New Variables — December Update
+
+I decided to include quizzes as well because I realized that not every exam or quiz requires the same amount of preparation. I want to keep track of which ones I actually studied for.
+
+| Variable | Description | Unit |
+|---|---|---|
+| assessment_date | Date of the exam or quiz | YYYY-MM-DD |
+| assessment_type | Whether it's an exam or quiz | Exam / Quiz |
+| assessment_time | Time the exam or quiz starts | HH:MM |
+| studied_for_assessment | Whether I studied for it | Yes / No / Unknown |
+| preparation_date | Date I studied for it, if I remember | YYYY-MM-DD |
+| weekly_screen_time | Total phone usage for that week | Minutes |
+| weekly_tiktok_usage | Total TikTok usage for that week | Minutes |
+| weekly_instagram_usage | Total Instagram usage for that week | Minutes |
+
+## Additional Notes
+
+I have a quiz every Friday at 11:20 AM but I don't usually study for it.I also had another quiz on December 1 at 4:40 PM, which I studied for on November 30 at night.I thought it would be better to include this difference instead of treating every quiz the same way.
+
+I collected three more weeks of Screen Time data in December. Since these are weekly totals,I'll keep them in a separate table rather than using the same numbers for each day.
+
+I also need to be careful with the sleep dates because some of my records go past midnight.I'll check the dates and times before matching them with my class schedule and exams.
