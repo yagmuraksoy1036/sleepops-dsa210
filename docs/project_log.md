@@ -10,7 +10,7 @@ This semester I'm taking IE305, IE311, IE451, MATH204 and DSA210. Some days I ha
 
 I wanted to see if I could actually notice these differences in my sleep records.That's how I ended up choosing this topic.
 
-## Mid-November 202mi6 — Looking at My Data
+## Mid-November 2026 — Looking at My Data
 
 I chose September 28, 2026 as the starting date because that's when school started.I have older sleep data too, but I thought it would be easier to start with the fall semester since I already have my class and exam schedules.
 
