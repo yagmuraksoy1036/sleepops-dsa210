@@ -10,7 +10,7 @@ This semester I'm taking IE305, IE311, IE451, MATH204 and DSA210. Some days I ha
 
 I wanted to see if I could actually notice these differences in my sleep records.That's how I ended up choosing this topic.
 
-## Mid-November 2026 — Looking at My Data
+## Mid-November 202mi6 — Looking at My Data
 
 I chose September 28, 2026 as the starting date because that's when school started.I have older sleep data too, but I thought it would be easier to start with the fall semester since I already have my class and exam schedules.
 
@@ -30,12 +30,25 @@ So far I've chosen my topic, collected my initial data and started figuring out 
 
 I also have sleep data from the summer. I did an internship for about two months, working from 8 AM to 5 PM and then spent around two and a half weeks in Adana on holiday. My sleep schedule was quite different back then. I might compare these periods later but for now I want to focus on the semester.
 
+
+## December 14, 2026 — Updating My Data
+
+I went through my iPhone sleep records again and added the entries from November 24 to December 14. I now have records for 64 different dates since the semester started.There are still some missing days and a few repeated entries so I'm using the same method as before and keeping the last entry shown for each date.
+
+I also collected three more weeks of Screen Time data. I have weekly totals for TikTok, Instagram and my overall phone usage but I still don't have all the daily values.I'll keep these separately for now.
+
+I also realized that I should include quizzes in my exam calendar.I have a quiz every Friday at 11:20 AM that I don't usually study for. But on November 30 at night, I studied for another quiz I had on December 1 at 4:40 PM.I think it might be interesting to see if preparing for an assessment makes a difference compared to the ones I don't really study for.
+
+I had my MATH204 exam on December 5 and IE311 on December 13.Now that I have more sleep records from these weeks I want to see if there's any noticeable change around those dates.
+
 ## Next Steps
 
-- Organize my sleep records and check for missing or repeated entries.
-- Put my sleep data together with my class schedule and exam dates.
-- Make some graphs to see how my sleep changes during the week.
-- Compare nights before early classes and exams with other nights.
-- Use statistical tests to check the differences.
-- Try a simple prediction model if I have enough data.
-- Add my results and figures to the repository as I continue.
+- Put all my sleep records into one dataset and check the missing or repeated entries.
+- Calculate my sleep durations and make sure the dates and times are correct.
+- Match my sleep records with my class schedule, exams and quizzes.
+- Start working with the data in Python and make my first graphs.
+- Compare my sleep patterns on different weekdays and before early classes.
+- Look at the days around exams and see if there are any differences worth testing.
+- Use statistical tests to check the results.
+- Try a simple prediction model and compare it with a baseline if I have enough data.
+- Add my figures,results and what I learn to GitHub as I continue.
