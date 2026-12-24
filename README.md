@@ -142,3 +142,37 @@ Some dates are missing, and screen time is recorded weekly rather than daily. Th
 Since the observations come from the same person over time, the independence assumption of the t-tests may not fully hold. I therefore treat the statistical tests as exploratory.
 One thing I learned from this project is that the results do not always match what I expect. For example, I thought more screen time would mean less sleep, but my data did not show that. My regression model also did not perform better than the simple baseline. These results made me realize that checking and explaining the data is just as important as building the model.
 
+
+---
+
+## How to Run the Project
+
+I used Python 3.12 and Spyder for this project. The main libraries are pandas, matplotlib, scipy, and scikit-learn.
+
+To install the libraries, run:
+
+```bash
+pip install -r requirements.txt
+```
+
+The analysis uses four CSV files:
+
+- `sleep_raw.csv`
+- `weekday_schedule.csv`
+- `academic_events.csv`
+- `weekly_screen_time.csv`
+
+I keep these files locally because they contain personal information. They are not included in the public repository.
+
+If the required CSV files are available, they should be placed in the same folder as the Python scripts. The scripts can then be run in this order:
+
+```bash
+python 01_sleep_eda.py
+python 02_academic_analysis.py
+python 03_screen_time_analysis.py
+python 04_hypothesis_prediction.py
+```
+
+The first script explores my sleep records. The second compares sleep with my academic schedule, and the third looks at weekly screen time. The last script includes hypothesis tests and a simple prediction model.
+
+The scripts save graphs and summary tables as output files. Since the original personal data is not public, the exact numerical results cannot currently be reproduced by someone downloading only this repository.
