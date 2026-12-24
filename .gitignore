@@ -1,0 +1,10 @@
+sleep_raw.csv
+sleep_raw.xlsx
+sleepops_private_data.xlsx
+weekday_schedule.csv
+academic_events.csv
+weekly_screen_time.csv
+
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
