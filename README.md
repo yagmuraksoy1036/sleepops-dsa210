@@ -140,6 +140,5 @@ My project is based on one person's records, so the findings cannot be generaliz
 Some dates are missing, and screen time is recorded weekly rather than daily. The academic comparisons also depend on matching the recorded dates to the correct nights, which needs further verification.
 
 Since the observations come from the same person over time, the independence assumption of the t-tests may not fully hold. I therefore treat the statistical tests as exploratory.
-
-Working on SleepOps helped me understand that data science is not just about getting interesting numbers. It is also about checking data quality, questioning assumptions, comparing models fairly, and reporting unexpected results.
+One thing I learned from this project is that the results do not always match what I expect. For example, I thought more screen time would mean less sleep, but my data did not show that. My regression model also did not perform better than the simple baseline. These results made me realize that checking and explaining the data is just as important as building the model.
 
