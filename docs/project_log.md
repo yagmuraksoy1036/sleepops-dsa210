@@ -52,3 +52,20 @@ I had my MATH204 exam on December 5 and IE311 on December 13.Now that I have mor
 - Use statistical tests to check the results.
 - Try a simple prediction model and compare it with a baseline if I have enough data.
 - Add my figures,results and what I learn to GitHub as I continue.
+
+
+### December 24–25, 2026 — Data Analysis and First Results
+
+I updated my sleep dataset with the latest records and reached 72 observations. I checked for duplicate dates and missing values before continuing the analysis. There were no duplicate dates, but 16 dates were missing, so I decided not to fill them with estimated values.
+
+I first looked at the overall sleep patterns using descriptive statistics and graphs. Then I added my weekly class schedule and exam dates to see whether my academic schedule was related to my sleep duration.
+
+One result that stood out was the difference between early and later class days. My average recorded sleep duration was 8.08 hours on early-class days and 9.19 hours on later-class days. I also compared assessment dates with other days and used Welch's t-tests to explore the differences.
+
+For screen time, I used eight complete weeks of iPhone data. The correlation between weekly screen time and average sleep duration was 0.38. I expected a negative relationship, so this result surprised me a little.
+
+I also tried a simple Linear Regression model to predict sleep duration. I used a chronological train-test split and compared the model with a baseline prediction. The baseline MAE was 0.95 hours, while the regression MAE was 0.96 hours. The model did not perform better than the baseline, but I think this was still useful to see.
+
+Finally, I uploaded the analysis scripts and updated graphs to GitHub and added the results to my README.
+
+I still need to check the date interpretation of my sleep records and make sure my documentation matches the final dataset.
