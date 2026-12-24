@@ -64,3 +64,82 @@ I had my MATH204 exam on December 5 and IE311 on December 13, so I'm especially 
 I also thought it would make sense to include quizzes in my academic calendar. I have a quiz every Friday at 11:20 AM, but I don't usually study for those. On December 1, I had another quiz at 4:40 PM that I actually studied for on November 30 at night. I think it might be interesting to see if there's any difference between assessments I prepare for and the ones I don't really study for.
 
 For now, I'm going to focus on getting all these records into a proper dataset and start working with them in Python.
+
+
+---
+
+## Results and Discussion
+
+### Sleep Patterns
+
+I analyzed 72 sleep records from September 28 to December 24, 2026. The average recorded sleep interval was 8.74 hours, and the shortest one was 4 hours. There were 16 missing dates, which I decided to leave as missing rather than fill with estimated values.
+
+I also noticed differences between weekdays. Wednesday had the lowest average (7.22 hours), while Sunday had the highest (10.17 hours).
+
+![Sleep Distribution](sleep_distribution.png)
+
+![Average Sleep by Weekday](sleep_by_weekday.png)
+
+### Academic Schedule
+
+One of my main questions was whether earlier classes were associated with shorter sleep.
+
+| First Class | Records | Average Duration |
+|---|---:|---:|
+| Early (08:40 or 09:40) | 35 | 8.08 hours |
+| Later (10:40) | 23 | 9.19 hours |
+
+The difference was around 67 minutes. An exploratory Welch's t-test gave a p-value of 0.0005.
+
+This was the strongest difference I observed, although it does not mean that early classes directly caused shorter sleep.
+
+![Class Schedule Comparison](class_comparison.png)
+
+### Exams and Quizzes
+
+I also compared sleep intervals on assessment dates and other dates.
+
+| Day Type | Records | Average Duration |
+|---|---:|---:|
+| Assessment dates | 5 | 8.07 hours |
+| Other dates | 67 | 8.79 hours |
+
+The difference was about 43 minutes, but the p-value was 0.0847. This was above the 0.05 significance level. With only five matching assessment records, I would not draw a strong conclusion from this result.
+
+![Assessment Comparison](assessment_comparison.png)
+
+### Screen Time
+
+For this part, I used eight complete weeks of iPhone Screen Time data.
+
+The Pearson correlation between total weekly screen time and average recorded sleep duration was **0.38**.
+
+I expected the relationship to be negative, but the result was actually positive. This does not mean that using my phone more improves my sleep. Weekly averages cannot tell me what happened immediately before bedtime, and eight weeks is a small sample.
+
+![Screen Time and Sleep](weekly_screen_sleep.png)
+
+### Prediction
+
+I wanted to see whether basic academic schedule information could help predict sleep duration.
+
+I used Linear Regression with class schedule, assessment dates, and weekend information. I trained the model on the earlier 80% of records and tested it on the remaining 20%.
+
+I also compared it with a simple baseline that always predicts the average sleep duration in the training data.
+
+| Model | Test MAE |
+|---|---:|
+| Mean Baseline | 0.95 hours |
+| Linear Regression | 0.96 hours |
+
+The regression model performed slightly worse than the baseline. I think this is an important result because it shows that building a model does not automatically mean making better predictions.
+
+### Limitations and What I Learned
+
+My project is based on one person's records, so the findings cannot be generalized to all university students. The sleep values come from recorded bed and wake times, not actual sleep measurements from a wearable device.
+
+Some dates are missing, and screen time is recorded weekly rather than daily. The academic comparisons also depend on matching the recorded dates to the correct nights, which needs further verification.
+
+Since the observations come from the same person over time, the independence assumption of the t-tests may not fully hold. I therefore treat the statistical tests as exploratory.
+
+Working on SleepOps helped me understand that data science is not just about getting interesting numbers. It is also about checking data quality, questioning assumptions, comparing models fairly, and reporting unexpected results.
+
