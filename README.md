@@ -49,9 +49,9 @@ Since this is personal, observational data, I won't be able to say that an exam 
 
 I've collected my initial sleep records, class timetable,exam dates, and the Screen Time summaries available on my phone.
 
-I'm working now to get all of this into one dataset, looking for duplicates and making sure the dates are consistent from place to place.
+I organized my data into separate CSV files and checked for missing dates and duplicates before starting the analysis.
 
-The next step is to finish cleaning the data and start exploring it in Python.I'll add the analysis, figures, and findings to this repository as I work through the project.
+I completed the exploratory analysis, compared sleep with my class schedule and screen time, and tested a simple prediction model. I added the Python scripts, graphs, and results to this repository.
 
 ## December 14, 2026 — Data Update
 
@@ -63,8 +63,7 @@ I had my MATH204 exam on December 5 and IE311 on December 13, so I'm especially 
 
 I also thought it would make sense to include quizzes in my academic calendar. I have a quiz every Friday at 11:20 AM, but I don't usually study for those. On December 1, I had another quiz at 4:40 PM that I actually studied for on November 30 at night. I think it might be interesting to see if there's any difference between assessments I prepare for and the ones I don't really study for.
 
-For now, I'm going to focus on getting all these records into a proper dataset and start working with them in Python.
-
+I organized these records into CSV files and analyzed them in Python. The results are presented below.
 
 ---
 
