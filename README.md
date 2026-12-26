@@ -16,9 +16,9 @@ I am looking at my sleep data in relation to my university timetable,exam dates 
 
 There are a few things I want to figure out:
 
-1. **Early classes:** Do I actually go to bed earlier when I have an early class the next morning, or do I just end up sleeping less?
-2. **Exam periods:** Is there a noticeable difference in my bedtime or sleep duration in the days leading up to an exam?
-3. **Screen time:** Are the days when I spend more time on my phone also the days when I go to sleep later?
+1. **Early classes:** Is my recorded sleep duration shorter on days when my first class starts early?
+2. **Exams and quizzes:** Do I sleep less on assessment dates compared to other days?
+3. **Screen time:** Is there a relationship between my weekly phone usage and average sleep duration?
 
 I'm also interested in trying a simple prediction model to see how much of my sleep timing can be explained by my academic schedule.
 
