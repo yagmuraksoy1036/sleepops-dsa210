@@ -5,17 +5,13 @@
 
 ## Project Overview
 
-SleepOps is my DSA210 project, where I wanted to understand how my university schedule, exams, and phone usage might be related to my sleeping habits.
+SleepOps is my DSA210 project, where I wanted to see how my university schedule, exams, and phone usage relate to my sleeping habits.
 
-For this project, I worked with 72 sleep records from Fall 2026, together with my class schedule, exam dates, and eight weeks of iPhone Screen Time data.
+I used my own sleep records from Fall 2026 and combined them with my class schedule, exam dates, and weekly Screen Time data.
 
-One thing that stood out to me was that I slept around 67 minutes less on days when I had early classes. I also expected higher screen time to be linked to less sleep, but my data actually showed a small positive correlation.
+I started by looking at my sleep patterns, then compared different days and tried a simple prediction model. Some results were different from what I expected, which made the analysis more interesting for me.
 
-I also tried using Linear Regression to predict my sleep duration and compared it with a simple baseline. The regression model didn't perform better, which made me realize that having more variables doesn't always lead to better predictions.
-
-I included my analysis, graphs, and results below.
-
-The full analysis, graphs, and results are included below.
+The graphs and detailed results are included below.
 
 ## Project Background
 
@@ -149,12 +145,13 @@ The regression model performed slightly worse than the baseline. I think this is
 
 ### Limitations and What I Learned
 
-My project is based on one person's records, so the findings cannot be generalized to all university students. The sleep values come from recorded bed and wake times, not actual sleep measurements from a wearable device.
+Since this project is based only on my own sleep records, I can't assume that the same patterns apply to other students. I also have some missing dates, and my Screen Time data is weekly rather than daily.
 
-Some dates are missing, and screen time is recorded weekly rather than daily. The academic comparisons also depend on matching the recorded dates to the correct nights, which needs further verification.
+Another thing I had to consider was how I matched my sleep records with class and exam dates. Also, since all the records come from me over time, the observations might be related to each other. This means I need to be careful when interpreting the p-values.
 
-Since the observations come from the same person over time, the independence assumption of the t-tests may not fully hold. I therefore treat the statistical tests as exploratory.
-One thing I learned from this project is that the results do not always match what I expect. For example, I thought more screen time would mean less sleep, but my data did not show that. My regression model also did not perform better than the simple baseline. These results made me realize that checking and explaining the data is just as important as building the model.
+One thing that surprised me was the Screen Time result. I expected more phone usage to be related to less sleep, but my data showed a positive correlation. My regression model also didn't perform better than the baseline.
+
+I think the biggest thing I learned from this project was that getting unexpected results is also part of data analysis. It made me pay more attention to how I interpret the numbers instead of just focusing on building a model.
 
 
 ---
