@@ -2,6 +2,18 @@
 
 ### Exploring the Association Between Sleep, University Timetable and Screen Time
 
+## Project Overview
+
+SleepOps is my DSA210 project where I look at how my university schedule, exams, and phone usage relate to my sleep habits.
+
+I used 72 sleep records from the Fall 2026 semester, along with my class timetable, assessment dates, and eight weeks of iPhone Screen Time data.
+
+The most noticeable result was that I recorded about 67 minutes less sleep on days with early classes. I also found a small positive correlation between weekly screen time and sleep duration, which was not what I expected.
+
+I tried Linear Regression to predict sleep duration, but it performed slightly worse than a simple baseline. Even though the model did not improve the predictions, comparing the two helped me better understand the limits of my data.
+
+The full analysis, graphs, and results are included below.
+
 ## Project Background
 
 I've been tracking my sleep on my iPhone for years but I never really thought of analyzing it until this semester.
